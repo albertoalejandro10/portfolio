@@ -35,6 +35,12 @@
     "jobSuccess": "100% de éxito en trabajos",
     "jobSuccessTooltip": "El puntaje de éxito de Upwork refleja la satisfacción constante de los clientes en todo mi historial de contratos."
   },
+  "timeline": {
+    "title": "Experiencia y Educación",
+    "all": "Todo",
+    "work": "Trabajo",
+    "education": "Educación"
+  },
   "error": {
     "title": "Página no encontrada",
     "description": "Lo siento, pero esta página no pudo ser encontrada.",

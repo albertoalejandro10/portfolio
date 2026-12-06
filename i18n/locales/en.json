@@ -35,6 +35,12 @@
     "jobSuccess": "100% Job Success",
     "jobSuccessTooltip": "Upwork's Job Success Score reflects consistent client satisfaction across my entire contract history."
   },
+  "timeline": {
+    "title": "Experience & Education",
+    "all": "All",
+    "work": "Work",
+    "education": "Education"
+  },
   "error": {
     "title": "Page Not Found",
     "description": "I am sorry but this page could not be found.",

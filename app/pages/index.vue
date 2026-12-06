@@ -36,11 +36,10 @@ usePageSeo(page)
         container: 'pt-0!'
       }"
     >
-      <UPageGrid class="lg:grid-cols-2">
-        <LandingAbout :page class="md:col-span-2" />
-        <LandingEducationExperience :page />
-        <LandingWorkExperience :page />
-      </UPageGrid>
+      <div class="flex flex-col gap-8">
+        <LandingAbout :page />
+        <LandingExperienceTimeline :page />
+      </div>
     </UPageSection>
     <!-- Lazy load below-fold components -->
     <LazyLandingIntroVideo :page />

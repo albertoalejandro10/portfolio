@@ -18,7 +18,8 @@ experience:
         logo: /logos/fai.svg
         url: https://www.faiplus.com/
         color: "#FFFFFF"
-      description: Mantengo y mejoro continuamente FAI+, una plataforma de e-learning por suscripción (LMS), haciéndome cargo de todo el stack — la aplicación Nuxt, los modelos de datos en PostgreSQL, las integraciones de pago y la infraestructura AWS donde opera.
+        rounded: false
+      description: Desarrollo y mantengo múltiples aplicaciones web full-stack usando Nuxt, TypeScript y PostgreSQL, incluyendo la plataforma de e-learning FAI+. Gestiono APIs backend, integraciones de pago e infraestructura en la nube con AWS.
       icon: i-lucide-layers
     - date: Oct. 2024 - Feb. 2026
       title: Desarrollador Nuxt.js

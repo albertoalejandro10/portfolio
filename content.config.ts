@@ -56,7 +56,8 @@ export default defineContentConfig({
               name: z.string(),
               url: z.string(),
               logo: z.string().editor({ input: 'icon' }),
-              color: z.string()
+              color: z.string(),
+              rounded: z.boolean().optional()
             })
           }))
         }),
@@ -70,7 +71,8 @@ export default defineContentConfig({
               name: z.string(),
               url: z.string(),
               logo: z.string().editor({ input: 'icon' }),
-              color: z.string()
+              color: z.string(),
+              rounded: z.boolean().optional()
             })
           }))
         }),
@@ -114,7 +116,8 @@ export default defineContentConfig({
               name: z.string(),
               url: z.string(),
               logo: z.string().editor({ input: 'icon' }),
-              color: z.string()
+              color: z.string(),
+              rounded: z.boolean().optional()
             })
           }))
         }),
@@ -128,7 +131,8 @@ export default defineContentConfig({
               name: z.string(),
               url: z.string(),
               logo: z.string().editor({ input: 'icon' }),
-              color: z.string()
+              color: z.string(),
+              rounded: z.boolean().optional()
             })
           }))
         }),
